@@ -1,0 +1,15 @@
+{
+  "name": "doacao-pix-ate-o-ultimo-latido",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "testar": "node --env-file=.env scripts/testar-api.js",
+    "cancelar": "node --env-file=.env scripts/cancelar-assinatura.js"
+  },
+  "engines": { "node": ">=20.6" },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

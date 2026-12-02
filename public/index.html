@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patinhas de Esperança · Enquanto houver vida, haverá esperança</title>
+<meta name="description" content="Resgatar, cuidar e dar uma nova oportunidade aos animais que precisam de ajuda. Doe com Pix, uma vez ou todo mês.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cg fill=%27%23C8102E%27%3E%3Cellipse cx=%274.6%27 cy=%2711%27 rx=%272%27 ry=%272.8%27 transform=%27rotate(-22 4.6 11)%27/%3E%3Cellipse cx=%279%27 cy=%276%27 rx=%272.1%27 ry=%273%27 transform=%27rotate(-8 9 6)%27/%3E%3Cellipse cx=%2715%27 cy=%276%27 rx=%272.1%27 ry=%273%27 transform=%27rotate(8 15 6)%27/%3E%3Cellipse cx=%2719.4%27 cy=%2711%27 rx=%272%27 ry=%272.8%27 transform=%27rotate(22 19.4 11)%27/%3E%3Cpath d=%27M12 22c-.3 0-6-3.7-6-7.4 0-2 1.5-3.4 3.2-3.4 1.2 0 2.2.6 2.8 1.6.6-1 1.6-1.6 2.8-1.6 1.7 0 3.2 1.4 3.2 3.4 0 3.7-5.7 7.4-6 7.4z%27/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="paws" id="paws" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="4.6" cy="11" rx="2" ry="2.8" transform="rotate(-22 4.6 11)"/><ellipse cx="9" cy="6" rx="2.1" ry="3" transform="rotate(-8 9 6)"/><ellipse cx="15" cy="6" rx="2.1" ry="3" transform="rotate(8 15 6)"/><ellipse cx="19.4" cy="11" rx="2" ry="2.8" transform="rotate(22 19.4 11)"/><path d="M12 22c-.3 0-6-3.7-6-7.4 0-2 1.5-3.4 3.2-3.4 1.2 0 2.2.6 2.8 1.6.6-1 1.6-1.6 2.8-1.6 1.7 0 3.2 1.4 3.2 3.4 0 3.7-5.7 7.4-6 7.4z"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.9 6.2 4.5c2-.2 3.9.8 5.8 3 1.9-2.2 3.8-3.2 5.8-3 3.5.4 5.3 3.9 3.8 7.3C19.5 16.4 12 21 12 21z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h9"/></g></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20l1.4-4.2A8 8 0 1112 20a8 8 0 01-3.8-1z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></g></symbol>
+</svg>
+
+<div class="page">
+
+  <header class="top">
+    <div class="wrap">
+      <div class="brand"><span class="brand-ic" aria-hidden="true"><svg width="20" height="20" style="color:#fff"><use href="#i-paw"/></svg></span><span id="brand-name">Patinhas de Esperança</span></div>
+      <nav aria-label="Principal">
+        <a href="#como">Como funciona</a>
+        <a href="#transparencia" id="nav-transp" hidden>Transparência</a>
+        <a href="#faq">Dúvidas</a>
+        <button class="btn btn-amber" type="button" data-open="unica">Doar agora</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-head">
+        <span class="tag" id="slogan">Enquanto houver vida, haverá esperança.</span>
+        <h1>Cada Pix <em>socorre</em> um animal desabrigado ou doente.</h1>
+        <p class="lead">Sua doação ajuda a pagar tratamento veterinário, remédios, ração e abrigo para animais abandonados e doentes. Leva menos de um minuto.</p>
+      </div>
+
+      <div class="vsl">
+        <!-- Coloque o arquivo do vídeo na pasta public/ com o nome video.mp4 -->
+        <video src="video.mp4" aria-label="Vídeo de apresentação da ONG Patinhas de Esperança" autoplay loop muted playsinline controls width="922" height="720"></video>
+      </div>
+
+      <div class="hero-cta">
+        <div class="cta-row">
+          <button class="btn btn-amber cta-main" type="button" data-open="mensal">
+            <span class="rec">Recomendado</span>
+            <svg width="22" height="22" aria-hidden="true"><use href="#i-paw"/></svg>
+            <span>Quero ajudar todo mês<small id="from-mensal">Doação mensal por Pix</small></span>
+          </button>
+          <button class="btn btn-line" type="button" data-open="unica">Doar uma vez</button>
+        </div>
+      </div>
+
+      <div class="goalcard" id="goalcard" hidden>
+        <div class="goal" hidden>
+          <div class="goal-l"><span><span class="dot" aria-hidden="true"></span>Meta de arrecadação</span><span class="pill" id="goal-pct">0%</span></div>
+          <div class="goal-v"><b id="goal-raised">R$ 0</b> <span>de <span id="goal-total">R$ 0</span></span></div>
+          <div class="goal-bar" id="goal-bar" role="progressbar" aria-label="Progresso da meta de arrecadação" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="goal-fill" id="goal-fill"></div></div>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trustband" id="trustband" hidden>
+    <div class="wrap"><h2>Salve nossos animais!</h2><ul class="trust" id="trust" aria-label="Garantias"></ul></div>
+  </section>
+
+  <section class="mission" id="missao" hidden>
+    <div class="wrap">
+      <svg class="pawmark" aria-hidden="true"><use href="#i-paw"/></svg>
+      <span class="kicker">Nossa missão</span>
+      <h2 id="missao-t"></h2>
+      <p class="slogan" id="missao-s"></p>
+    </div>
+  </section>
+
+  <!-- Quem está por trás da campanha (só aparece se config.organizacao tiver dados) -->
+  <section class="sec" id="transparencia" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Transparência</span><h2>Antes de doar, confira quem está por trás da campanha</h2><p>Transparência também é facilitar o acesso às informações de quem recebe as doações.</p></div>
+      <div class="cards" id="org"></div>
+    </div>
+  </section>
+
+  <!-- Pix direto (só aparece se config.pix.chave estiver preenchida) -->
+  <section class="sec pixdir" id="pixdireto" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Pix direto</span><h2>Prefere doar direto pelo Pix?</h2><p>Você pode contribuir direto pelo app do seu banco, no valor que quiser.</p></div>
+      <div class="pixbox">
+        <small id="pd-tipo">Chave Pix</small>
+        <strong id="pd-chave"></strong>
+        <div class="who" id="pd-quem"></div>
+        <button class="btn btn-teal btn-block" type="button" id="pd-copy"><svg width="20" height="20" aria-hidden="true"><use href="#i-copy"/></svg><span>Copiar chave Pix</span></button>
+      </div>
+      <ol class="pix-steps">
+        <li><b>1</b>Copie a chave acima.</li>
+        <li><b>2</b>Abra o app do seu banco e escolha Pix.</li>
+        <li><b>3</b>Cole a chave, confira o recebedor e conclua a doação.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Quem recebe (só aparece se config.abrigos tiver itens) -->
+  <section class="sec" id="abrigos" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Quem recebe</span><h2>Quem a ONG ajuda</h2></div>
+      <div class="car"><div class="track" id="abrigos-track"></div><div class="arrows"><button type="button" data-car="abrigos-track" data-dir="-1" aria-label="Anterior"><svg width="20" height="20"><use href="#i-left"/></svg></button><button type="button" data-car="abrigos-track" data-dir="1" aria-label="Próximo"><svg width="20" height="20"><use href="#i-right"/></svg></button></div></div>
+    </div>
+  </section>
+
+  <section class="sec band" id="impacto">
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Como ajudar</span><h2>Cada doação é a diferença entre um animal ter ou não ter uma chance</h2></div>
+      <div class="vs">
+        <div class="no"><h3><svg width="20" height="20" style="color:#C0392B" aria-hidden="true"><use href="#i-x"/></svg>Sem apoio</h3>
+          <ul><li>A ração acaba antes do fim do mês.</li><li>Animais doentes ficam sem tratamento.</li><li>Quem foi resgatado volta a depender da rua.</li></ul></div>
+        <div class="yes"><h3><svg width="20" height="20" style="color:var(--teal)" aria-hidden="true"><use href="#i-check"/></svg>Com você</h3>
+          <ul><li>Ração e abrigo para quem não tem para onde ir.</li><li>Remédios e atendimento veterinário para os doentes.</li><li>Mais animais resgatados e a caminho da adoção.</li></ul></div>
+      </div>
+      <div class="cta-center">
+        <p>Doar todo mês, mesmo um valor pequeno, ajuda a ONG a se planejar. Mas uma doação única também faz diferença.</p>
+        <button class="btn btn-amber btn-block" type="button" data-open="mensal"><svg width="20" height="20" aria-hidden="true"><use href="#i-paw"/></svg>Quero ajudar todo mês</button>
+        <small>Pix confirmado na hora · você escolhe o valor</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="como">
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Como funciona</span><h2>Três passos, menos de um minuto</h2></div>
+      <div class="steps">
+        <div class="step"><div class="step-n">1</div><h3>Você escolhe quanto doar</h3><p id="step1-p">Escolha um dos valores ou digite o que o seu coração mandar.</p></div>
+        <div class="step"><div class="step-n">2</div><h3>Paga pelo Pix</h3><p>O código é gerado na hora, sem sair desta página. Pague com QR Code ou copia e cola.</p></div>
+        <div class="step"><div class="step-n">3</div><h3>Sua ajuda vira cuidado</h3><p>A doação vira ração, remédio e atendimento veterinário. O comprovante fica no app do seu banco.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outras campanhas (só aparece se config.campanhas tiver itens) -->
+  <section class="sec" id="campanhas" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Outras campanhas</span><h2>Escolha uma causa para ajudar</h2><p>Todas usam o mesmo Pix seguro e vão para a ONG.</p></div>
+      <div class="camps" id="camps"></div>
+    </div>
+  </section>
+
+  <!-- Fotos dos animais (só aparece se config.fotos tiver itens) -->
+  <section class="sec" id="fotos" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Quem precisa de você</span><h2>Animais que precisam de ajuda</h2><p>Toque em uma foto para ver maior.</p></div>
+      <div class="gal" id="gal"></div>
+    </div>
+  </section>
+
+  <!-- Vídeos (só aparece se config.videos tiver itens) -->
+  <section class="sec band" id="videos" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Vídeos</span><h2>Veja de perto o que a sua doação faz</h2></div>
+      <div class="car"><div class="track" id="vid-track"></div><div class="arrows"><button type="button" data-car="vid-track" data-dir="-1" aria-label="Anterior"><svg width="20" height="20"><use href="#i-left"/></svg></button><button type="button" data-car="vid-track" data-dir="1" aria-label="Próximo"><svg width="20" height="20"><use href="#i-right"/></svg></button></div></div>
+    </div>
+  </section>
+
+  <!-- Para onde vai cada real (só aparece se config.custos tiver itens) -->
+  <section class="sec band" id="custos" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Transparência</span><h2>Para onde vai cada real</h2></div>
+      <div class="table" id="custos-tab"></div>
+    </div>
+  </section>
+
+  <!-- Linha do tempo (só aparece se config.atualizacoes tiver itens) -->
+  <section class="sec" id="atualizacoes" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Atualizações</span><h2>O que aconteceu até aqui</h2></div>
+      <ol class="tl" id="tl"></ol>
+    </div>
+  </section>
+
+  <!-- Depoimentos (só aparece se config.depoimentos tiver itens) -->
+  <section class="sec band" id="depoimentos" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Depoimentos</span><h2>Quem vive a causa, falando por si</h2></div>
+      <div class="car"><div class="track" id="dep-track"></div><div class="arrows"><button type="button" data-car="dep-track" data-dir="-1" aria-label="Anterior"><svg width="20" height="20"><use href="#i-left"/></svg></button><button type="button" data-car="dep-track" data-dir="1" aria-label="Próximo"><svg width="20" height="20"><use href="#i-right"/></svg></button></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head"><span class="kicker">Dúvidas frequentes</span><h2>Perguntas e respostas</h2></div>
+      <div class="faq" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="sec final">
+    <div class="wrap">
+      <h2>Sua doação de hoje pode salvar uma vida. Ajude agora.</h2>
+      <div class="cta-row">
+        <button class="btn btn-line" type="button" data-open="unica">Escolher um valor</button>
+        <button class="btn btn-amber" type="button" data-open="mensal"><svg width="20" height="20" aria-hidden="true"><use href="#i-paw"/></svg>Quero ajudar todo mês</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bottom">
+    <div class="wrap ft">
+      <div class="ft-l">
+        <div class="brand"><span class="brand-ic" aria-hidden="true"><svg width="20" height="20" style="color:#fff"><use href="#i-paw"/></svg></span><span id="ft-nome">Patinhas de Esperança</span></div>
+        <p id="ft-missao">Resgatar, cuidar e dar uma nova oportunidade aos animais que precisam de ajuda.</p>
+        <div class="social" id="ft-social"></div>
+        <ul class="ft-info" id="ft-info"></ul>
+      </div>
+      <nav class="ft-cols" id="ft-cols" aria-label="Rodapé"></nav>
+    </div>
+    <div class="wrap ft-copy">© <span id="ft-ano"></span> <span id="ft-nome2">Patinhas de Esperança</span>. Todos os direitos reservados.</div>
+  </footer>
+</div>
+
+<!-- Barra fixa -->
+<div class="bar" id="bar">
+  <div class="in">
+    <button class="btn btn-teal btn-once" type="button" data-open="unica">Doar agora</button>
+    <button class="btn btn-line btn-copy" type="button" id="bar-copy" hidden><svg width="18" height="18" aria-hidden="true"><use href="#i-copy"/></svg><span>Copiar Pix</span></button>
+    <button class="btn btn-amber btn-main" type="button" data-open="mensal"><span class="rec">Recomendado</span><span>Quero ajudar todo mês<small id="bar-from">Doação mensal por Pix</small></span></button>
+  </div>
+</div>
+
+<!-- Janela de doação -->
+<div class="modal" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title" hidden>
+  <div class="modal-box sheet">
+    <button class="modal-x" id="sh-x" type="button" aria-label="Fechar"><svg width="18" height="18"><use href="#i-x"/></svg></button>
+
+    <!-- Etapa 1: tipo e valor -->
+    <form id="s-valor" class="sheet-body" novalidate>
+      <h2 id="sh-title">Escolha o valor</h2>
+      <p class="sub">Pagamento por Pix, confirmado na hora.</p>
+      <div class="campbox" id="campbox" hidden><span class="campimg" id="campimg"></span><span>Doando para: <b id="campname"></b></span><button type="button" id="campx" aria-label="Doar para a ONG em geral">Trocar</button></div>
+      <div class="tabs" role="tablist" aria-label="Tipo de doação">
+        <button class="tab" type="button" role="tab" id="tab-mensal" data-tab="mensal" aria-selected="true"><span class="rec">Recomendado</span>Todo mês</button>
+        <button class="tab" type="button" role="tab" id="tab-unica" data-tab="unica" aria-selected="false">Uma vez</button>
+      </div>
+      <div class="amounts" id="amounts" role="group" aria-label="Valores sugeridos"></div>
+      <label for="outro">Outro valor <i id="range"></i></label>
+      <input id="outro" type="text" inputmode="decimal" placeholder="Ex.: 35,00" autocomplete="off">
+      <p class="note" id="note-mensal">Você paga a 1ª doação agora e autoriza as próximas no app do seu banco (Pix Automático). Depois o valor é cobrado todo mês, e você pode cancelar quando quiser, pelo app do banco ou falando com a ONG.</p>
+      <p class="err" id="err1" role="alert" hidden></p>
+      <button class="btn btn-teal btn-block" id="go" type="submit">Continuar</button>
+      <p class="fine">Você confirma o pagamento no app do seu banco.</p>
+    </form>
+
+    <!-- Etapa 2: seus dados -->
+    <form id="s-dados" class="sheet-body" novalidate hidden>
+      <h2>Seus dados</h2>
+      <p class="sub" id="dados-sub">Só o nome é obrigatório.</p>
+      <label for="nome" id="nome-l">Nome</label>
+      <input id="nome" type="text" autocomplete="name">
+      <label class="consent" id="anon-l" for="anon"><input id="anon" type="checkbox"><span>Prefiro não informar CPF, e-mail e celular</span></label>
+      <div id="extra">
+      <label for="email">E-mail <i id="email-o">(opcional)</i></label>
+      <input id="email" type="email" autocomplete="email">
+      <label for="cpf" id="cpf-l">CPF ou CNPJ <i id="cpf-o">(opcional)</i></label>
+      <input id="cpf" type="text" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00">
+      <label for="celular">Celular com DDD <i id="cel-o">(opcional)</i></label>
+      <input id="celular" type="text" inputmode="tel" autocomplete="tel-national" placeholder="(86) 99999-9999">
+      </div>
+      <label class="consent" id="consent-l" for="consent" hidden><input id="consent" type="checkbox"><span>Entendi que é uma doação mensal e autorizo a cobrança todo mês no valor escolhido. Posso cancelar quando quiser.</span></label>
+      <p class="err" id="err2" role="alert" hidden></p>
+      <button class="btn btn-teal btn-block" id="pay" type="submit">Gerar Pix</button>
+      <button class="linkbtn" id="back1" type="button">Voltar e alterar o valor</button>
+    </form>
+
+    <!-- Etapa 3: Pix -->
+    <div id="s-pix" hidden>
+      <div class="paybar">
+        <span class="pill-on"><span class="dot" aria-hidden="true" style="background:#FFB3BD;box-shadow:0 0 0 4px rgba(255,255,255,.2)"></span><span id="pb-tag">Doação em andamento</span></span>
+        <h2 id="pb-title">Falta <em>pouco</em></h2>
+        <p id="pb-sub">Sua doação será confirmada após o pagamento do Pix.</p>
+      </div>
+      <div class="paybody">
+        <div class="pcard">
+          <h3><b>1</b>Copie o código Pix</h3>
+          <div class="code"><small>Pix copia e cola</small><input id="brcode" type="text" readonly aria-label="Pix copia e cola"></div>
+          <button class="btn btn-teal btn-block" id="copy" type="button"><svg width="20" height="20" aria-hidden="true"><use href="#i-copy"/></svg><span id="copy-t">Copiar código Pix</span></button>
+        </div>
+        <div class="pcard">
+          <h3><b>2</b>Finalize no seu banco</h3>
+          <ul class="how">
+            <li><i>1</i><span>Abra o app ou site do seu <b>banco</b></span></li>
+            <li><i>2</i><span>Vá em <b>Pix → Pagar → Copia e Cola</b> e cole o código</span></li>
+            <li><i>3</i><span id="how3">Confira o valor e finalize a doação</span></li>
+          </ul>
+        </div>
+        <div class="pcard qrbox" id="qrcard">
+          <h3 style="justify-content:center">Ou escaneie o QR Code</h3>
+          <img id="qr" alt="QR Code do Pix" width="200" height="200">
+          <p>Aponte a câmera do celular para o QR Code no app do seu banco.</p>
+        </div>
+        <div class="waiting" id="wait" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="wait-t">Aguardando a confirmação do pagamento…</span></div>
+        <button class="linkbtn" id="back2" type="button">Alterar valor</button>
+      </div>
+    </div>
+
+    <!-- Etapa 4: obrigado -->
+    <div id="s-ok" class="ok" hidden>
+      <svg width="72" height="72" viewBox="0 0 72 72" fill="none" role="img" aria-label="Pagamento confirmado"><circle cx="36" cy="36" r="34" fill="#C8102E"/><path d="M22 37l10 10 18-22" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2 id="ok-title">Obrigado por fazer parte!</h2>
+      <p id="ok-text"></p>
+      <button class="btn btn-line" id="again" type="button">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Downsell: aparece uma vez se a pessoa escolher um valor e tentar sair sem gerar o Pix -->
+<div class="modal" id="downsell" role="dialog" aria-modal="true" aria-labelledby="ds-title" hidden>
+  <div class="modal-box">
+    <button class="modal-x" id="ds-x" type="button" aria-label="Fechar"><svg width="18" height="18"><use href="#i-x"/></svg></button>
+    <div class="modal-ic"><svg width="38" height="38" style="color:#fff" aria-hidden="true"><use href="#i-paw"/></svg></div>
+    <h2 id="ds-title">Espere mais um pouco…</h2>
+    <p id="ds-text">Antes de sair, saiba que muitos animais ainda precisam da sua ajuda. Cada doação faz a diferença.</p>
+    <p class="modal-strong">Sua ajuda pode salvar uma vida hoje!</p>
+    <button class="ds-main" id="ds-main" type="button"><svg width="22" height="22" aria-hidden="true"><use href="#i-paw"/></svg><span id="ds-main-t">Continuar minha doação</span></button>
+    <button class="ds-alt" id="ds-alt" type="button" hidden>Doar só R$ 20</button>
+    <button class="ds-no" id="ds-no" type="button">Agora não</button>
+  </div>
+</div>
+
+<!-- Página da campanha -->
+<div class="modal" id="campdet" role="dialog" aria-modal="true" aria-labelledby="cd-title" hidden>
+  <div class="modal-box cd">
+    <button class="modal-x" id="cd-x" type="button" aria-label="Fechar"><svg width="18" height="18"><use href="#i-x"/></svg></button>
+    <div class="cd-img" id="cd-img"></div>
+    <div class="cd-body">
+      <span class="kicker" id="cd-cat"></span>
+      <h2 id="cd-title"></h2>
+      <div class="cd-goal" id="cd-goal" hidden><b id="cd-raised"></b><span id="cd-meta"></span><div class="cbar"><i id="cd-bar"></i></div></div>
+      <button class="btn btn-amber btn-block" id="cd-go" type="button">Doar agora</button>
+      <div class="cd-text" id="cd-text"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Foto ampliada -->
+<div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+  <div class="lb">
+    <button class="modal-x" id="lb-x" type="button" aria-label="Fechar"><svg width="18" height="18"><use href="#i-x"/></svg></button>
+    <img id="lb-img" alt="">
+    <p id="lb-cap"></p>
+    <div class="arrows"><button type="button" id="lb-prev" aria-label="Anterior"><svg width="20" height="20"><use href="#i-left"/></svg></button><button type="button" id="lb-next" aria-label="Próxima"><svg width="20" height="20"><use href="#i-right"/></svg></button></div>
+  </div>
+</div>
+
+<!-- Notificação no canto: mostra SÓ doações reais confirmadas nas últimas 24 h -->
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>
+  <div class="toast-ic"><svg width="18" height="18" style="color:#fff" aria-hidden="true"><use href="#i-paw"/></svg></div>
+  <div><strong id="toast-t"></strong><span id="toast-s"></span></div>
+</div>
+
+<script src="config.js"></script>
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
